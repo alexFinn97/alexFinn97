@@ -19,6 +19,9 @@ Python · Docker
 ### Side projects
 - **[JLBS Construction](https://jlbswirral.co.uk)**: website for a Wirral building company, built on ASP.NET Core 10 and Azure (private repo)
 - **Controlled Bursts**: a side-scrolling squad extraction roguelike in C# with [MonoGame](https://monogame.net), in progress and not public yet
+- **[Pocket Tools](https://github.com/alexFinn97/mobile-tools)**: an Android app in .NET 10 and .NET MAUI that puts small everyday
+  tools in one place, starting with a microwave cooking-time converter and a UK/US unit converter. New tools plug in with one
+  line of registration, and GitHub Actions builds and tests every change
 - **[discord-adjutant](https://github.com/alexFinn97/discord-adjutant)**: a Python Discord bot for my friends' server that plays music
   in voice channels and warps faces in images. It ships as a multi-architecture Docker image, built and deployed by GitHub Actions
 
